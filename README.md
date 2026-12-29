@@ -55,15 +55,3 @@ Open `equity_mean_reversion.ipynb` in Google Colab and execute the notebook sequ
 ## Limitations
 
 The analysis is subject to potential survivorship bias, simplified execution assumptions, a limited equity universe and retrospective validation.
-
-## Author
-
-Risshi Arivananthan
-
-Applied Physics | Second Major in Data Analytics
-
-Nanyang Technological University, Singapore
-
-## Disclosure
-
-This educational research project was developed with AI-assisted coding and research guidance. Historical simulated performance does not establish future profitability.
